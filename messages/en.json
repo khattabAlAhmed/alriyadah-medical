@@ -1,0 +1,106 @@
+{
+    "HomePage": {
+        "test-text": "Test text",
+        "title": "My App",
+        "welcome": "Welcome to our application!"
+    },
+    "HeroSection": {
+        "slide1": {
+            "title": "Leading Healthcare Excellence",
+            "description": "Over 15 years of experience in managing and operating medical facilities with world-class standards.",
+            "cta": "Learn More"
+        },
+        "slide2": {
+            "title": "Complete Solutions from Concept to Operation",
+            "description": "From design and furnishing to management — we deliver integrated healthcare solutions with quality and sustainability.",
+            "cta": "View Services"
+        },
+        "slide3": {
+            "title": "Towards Reliable and Effective Healthcare",
+            "description": "Building healthcare systems that exceed expectations and enhance community well-being.",
+            "cta": "Contact Us"
+        }
+    },
+    "LanguageSwitch": {
+        "switchToArabic": "Switch to Arabic",
+        "switchToEnglish": "Switch to English"
+    },
+    "LoginForm": {
+        "welcomeBack": "Welcome back",
+        "loginWithSocial": "Login with your Google account",
+        "loginWithGoogle": "Login with Google",
+        "orContinueWith": "Or continue with",
+        "email": "Email",
+        "emailPlaceholder": "m@example.com",
+        "password": "Password",
+        "passwordPlaceholder": "********",
+        "login": "Login",
+        "noAccount": "Don't have an account?",
+        "signUpLink": "Sign up",
+        "termsAndPrivacy": "By clicking continue, you agree to our Terms of Service and Privacy Policy.",
+        "loginSuccess": "Login successful",
+        "loginWithGoogleSuccess": "Login with Google successful"
+    },
+    "SignupForm": {
+        "createAccount": "Create your account",
+        "enterEmailBelow": "Enter your email below to create your account",
+        "fullName": "Full Name",
+        "namePlaceholder": "John Doe",
+        "email": "Email",
+        "emailPlaceholder": "m@example.com",
+        "password": "Password",
+        "passwordPlaceholder": "********",
+        "createAccountButton": "Create Account",
+        "alreadyHaveAccount": "Already have an account?",
+        "loginLink": "Login",
+        "termsAndPrivacy": "By clicking continue, you agree to our Terms of Service and Privacy Policy.",
+        "signupSuccess": "Signup successful",
+        "orContinueWith": "Or continue with",
+        "signupWithGoogle": "Signup with Google"
+    },
+    "AboutUsSection": {
+        "title": "Who We Are",
+        "intro": "We are a team of specialized experts in the healthcare sector, combining more than 15 years of practical experience in hospital management and providing integrated health services, especially in complex environments and difficult humanitarian challenges.",
+        "mission": "Our company was founded to be a pioneer in the management and operation of health facilities, with a clear goal of raising the quality of healthcare, enhancing the efficiency of the services provided, and ensuring their sustainability in all health facilities, with special attention to areas facing fragility in their health systems.",
+        "approach": "We operate according to the highest accredited professional standards, and we seek to build strategic partnerships with health institutions, donor agencies, and both the public and private sectors, to provide practical solutions that meet the needs of communities and contribute to achieving a positive and sustainable impact on the lives of patients."
+    },
+    "Header": {
+        "home": "Home",
+        "aboutUs": "About Us",
+        "services": "Services",
+        "products": "Products",
+        "news": "News",
+        "contact": "Contact",
+        "medicalSuppliesProvision": "Medical Supplies Provision",
+        "managementAndOperation": "Management and Operation of Health Facilities",
+        "furnishingAndPreparation": "Furnishing and Preparation",
+        "evaluationAndConsultations": "Evaluation and Consultations",
+        "designAndConstruction": "Design and Construction"
+    },
+    "AuthError": {
+        "USER_NOT_FOUND": "User not found",
+        "FAILED_TO_CREATE_USER": "Failed to create user",
+        "FAILED_TO_CREATE_SESSION": "Failed to create session",
+        "FAILED_TO_UPDATE_USER": "Failed to update user",
+        "FAILED_TO_GET_SESSION": "Failed to get session",
+        "INVALID_PASSWORD": "Invalid password",
+        "INVALID_EMAIL": "Invalid email",
+        "INVALID_EMAIL_OR_PASSWORD": "Invalid email or password",
+        "SOCIAL_ACCOUNT_ALREADY_LINKED": "Social account already linked",
+        "PROVIDER_NOT_FOUND": "Provider not found",
+        "INVALID_TOKEN": "Invalid token",
+        "ID_TOKEN_NOT_SUPPORTED": "ID token not supported",
+        "FAILED_TO_GET_USER_INFO": "Failed to get user info",
+        "USER_EMAIL_NOT_FOUND": "User email not found",
+        "EMAIL_NOT_VERIFIED": "Email not verified",
+        "PASSWORD_TOO_SHORT": "Password too short",
+        "PASSWORD_TOO_LONG": "Password too long",
+        "USER_ALREADY_EXISTS": "User already exists",
+        "EMAIL_CAN_NOT_BE_UPDATED": "Email can not be updated",
+        "CREDENTIAL_ACCOUNT_NOT_FOUND": "Credential account not found",
+        "SESSION_EXPIRED": "Session expired",
+        "FAILED_TO_UNLINK_LAST_ACCOUNT": "Failed to unlink last account",
+        "ACCOUNT_NOT_FOUND": "Account not found",
+        "USER_ALREADY_HAS_PASSWORD": "User already has password",
+        "USER_ALREADY_EXISTS_USE_ANOTHER_EMAIL": "User already exists. Use another email."    }
+}

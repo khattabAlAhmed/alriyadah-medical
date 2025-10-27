@@ -224,6 +224,9 @@ const HeroSection = () => {
         <div className="absolute top-20 left-10 w-72 h-72 bg-primary/10 rounded-full blur-3xl animate-pulse" />
         <div className="absolute bottom-20 right-10 w-96 h-96 bg-primary/10 rounded-full blur-3xl animate-pulse" style={{ animationDelay: '1s' }} />
       </div>
+
+      {/* Bottom Gradient Edge Cover */}
+      {/* <div className="absolute bottom-0 left-0 right-0 h-10 bg-linear-to-t from-background via-background/80 to-transparent pointer-events-none z-19" /> */}
     </section>
   )
 }

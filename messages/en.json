@@ -62,7 +62,36 @@
         "title": "Who We Are",
         "intro": "We are a team of specialized experts in the healthcare sector, combining more than 15 years of practical experience in hospital management and providing integrated health services, especially in complex environments and difficult humanitarian challenges.",
         "mission": "Our company was founded to be a pioneer in the management and operation of health facilities, with a clear goal of raising the quality of healthcare, enhancing the efficiency of the services provided, and ensuring their sustainability in all health facilities, with special attention to areas facing fragility in their health systems.",
-        "approach": "We operate according to the highest accredited professional standards, and we seek to build strategic partnerships with health institutions, donor agencies, and both the public and private sectors, to provide practical solutions that meet the needs of communities and contribute to achieving a positive and sustainable impact on the lives of patients."
+        "approach": "We operate according to the highest accredited professional standards, and we seek to build strategic partnerships with health institutions, donor agencies, and both the public and private sectors, to provide practical solutions that meet the needs of communities and contribute to achieving a positive and sustainable impact on the lives of patients.",
+        "yearsExperience": "Years of Experience",
+        "internationalStandards": "International Standards",
+        "strategicPartnerships": "Strategic Partnerships"
+    },
+    "ServicesSection": {
+        "title": "Our Services",
+        "subtitle": "Comprehensive solutions for all your healthcare needs",
+        "services": {
+            "medicalSupplies": {
+                "title": "Medical Supplies Provision",
+                "description": "Providing high-quality medical equipment and devices to the Yemeni market."
+            },
+            "management": {
+                "title": "Management and Operation of Health Facilities",
+                "description": "Operating and managing health projects efficiently according to accredited standards."
+            },
+            "furnishing": {
+                "title": "Furnishing and Preparation",
+                "description": "Equipping health facilities with the necessary furniture and equipment professionally and accurately."
+            },
+            "evaluation": {
+                "title": "Evaluation and Consultations",
+                "description": "Offering specialized evaluations and consultations to improve the performance of health services."
+            },
+            "design": {
+                "title": "Design and Construction",
+                "description": "Integrated consulting services for the design and construction of medical projects."
+            }
+        }
     },
     "Header": {
         "home": "Home",

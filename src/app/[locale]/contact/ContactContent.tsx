@@ -38,6 +38,20 @@ import { Separator } from '@/components/ui/separator'
 import WorldMap from '@/components/ui/world-map'
 import { toast } from 'sonner'
 
+interface ContactItem {
+  label: string
+  value: string
+  href?: string
+  detail?: string
+  isNote?: boolean
+}
+
+interface ContactInfo {
+  icon: React.ComponentType<{ className?: string }>
+  title: string
+  items: ContactItem[]
+}
+
 const ContactContent = () => {
   const t = useTranslations('ContactPage')
   const [isSubmitting, setIsSubmitting] = useState(false)
@@ -88,7 +102,7 @@ const ContactContent = () => {
     },
   ]
 
-  const contactInfo = [
+  const contactInfo: ContactInfo[] = [
     {
       icon: MapPin,
       title: t('contactInfo.locations.title'),
@@ -192,7 +206,7 @@ const ContactContent = () => {
   return (
     <main className="min-h-screen">
       {/* Hero Section */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-primary/5 via-background to-secondary/5 py-20 md:py-32">
+      <section className="relative overflow-hidden bg-linear-to-br from-primary/5 via-background to-secondary/5 py-20 md:py-32">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -480,7 +494,7 @@ const ContactContent = () => {
           >
             <Card className="p-6 hover:shadow-lg transition-shadow duration-300">
               <div className="flex items-start gap-4">
-                <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0">
+                <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center shrink-0">
                   <MapPin className="w-6 h-6 text-primary" />
                 </div>
                 <div className="flex-1">
@@ -506,7 +520,7 @@ const ContactContent = () => {
 
             <Card className="p-6 hover:shadow-lg transition-shadow duration-300">
               <div className="flex items-start gap-4">
-                <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0">
+                <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center shrink-0">
                   <MapPin className="w-6 h-6 text-primary" />
                 </div>
                 <div className="flex-1">
@@ -579,7 +593,7 @@ const ContactContent = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-16 md:py-24 bg-gradient-to-br from-primary/10 via-secondary/5 to-primary/5">
+      <section className="py-16 md:py-24 bg-linear-to-br from-primary/10 via-secondary/5 to-primary/5">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, scale: 0.95 }}

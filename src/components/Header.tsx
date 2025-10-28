@@ -23,11 +23,11 @@ const Header = () => {
   }
 
   const serviceItems = [
-    { key: 'medicalSuppliesProvision' },
-    { key: 'managementAndOperation' },
-    { key: 'furnishingAndPreparation' },
-    { key: 'evaluationAndConsultations' },
-    { key: 'designAndConstruction' }
+    { key: 'medicalSuppliesProvision', href: 'medical-supplies-provision' },
+    { key: 'managementAndOperation', href: 'management-and-operation' },
+    { key: 'furnishingAndPreparation', href: 'furnishing-and-preparation' },
+    { key: 'evaluationAndConsultations', href: 'evaluation-and-consultations' },
+    { key: 'designAndConstruction', href: 'design-and-construction' }
   ]
 
   return (
@@ -68,7 +68,7 @@ const Header = () => {
                   {serviceItems.map((item, index) => (
                     <Link
                       key={index}
-                      href={`/services/${item.key}`}
+                      href={`/services/${item.href}`}
                       className="block px-4 py-2 text-sm text-foreground hover:bg-accent transition-colors"
                       onClick={() => setIsServicesOpen(false)}
                     >
@@ -144,7 +144,7 @@ const Header = () => {
                     {serviceItems.map((item, index) => (
                       <Link
                         key={index}
-                        href={`/services/${item.key}`}
+                        href={`/services/${item.href}`}
                         className="block px-4 py-2 text-sm text-muted-foreground hover:bg-accent rounded-md transition-colors"
                         onClick={() => {
                           setIsMobileMenuOpen(false)

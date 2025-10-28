@@ -488,5 +488,308 @@
         "FAILED_TO_UNLINK_LAST_ACCOUNT": "Failed to unlink last account",
         "ACCOUNT_NOT_FOUND": "Account not found",
         "USER_ALREADY_HAS_PASSWORD": "User already has password",
-        "USER_ALREADY_EXISTS_USE_ANOTHER_EMAIL": "User already exists. Use another email."    }
+        "USER_ALREADY_EXISTS_USE_ANOTHER_EMAIL": "User already exists. Use another email."
+    },
+    "ServicePages": {
+        "metaTitle": "Our Services - Al-Riyadah Al-Wataniya",
+        "metaDescription": "Discover our integrated services for managing and operating health facilities",
+        "hero": {
+            "title": "Our Services",
+            "subtitle": "Integrated and comprehensive solutions for all your health needs"
+        },
+        "medicalSuppliesProvision": {
+            "metaTitle": "Medical Supplies Provision - Al-Riyadah Al-Wataniya",
+            "metaDescription": "We provide high-quality medical supplies and modern medical equipment to the Yemeni market at the best prices and highest international standards.",
+            "hero": {
+                "title": "Medical Supplies Provision",
+                "subtitle": "Providing high-quality medical supplies and modern equipment",
+                "description": "We offer integrated services in supplying medical supplies and equipment to hospitals, health centers, and laboratories, with guaranteed quality and adherence to the highest international standards."
+            },
+            "overview": {
+                "title": "Service Overview",
+                "description": "Al-Riyadah specializes in supplying the most advanced medical supplies and equipment in the Yemeni market, focusing on quality and reliability.",
+                "subtitle": "We work with the largest and most renowned global companies in medical equipment"
+            },
+            "benefits": {
+                "title": "Why Choose Our Services",
+                "subtitle": "We guarantee you the best medical solutions",
+                "items": {
+                    "qualityAssurance": {
+                        "title": "Quality Assurance",
+                        "description": "All products are certified and comply with international standards"
+                    },
+                    "wideRange": {
+                        "title": "Wide Range",
+                        "description": "Thousands of medical products across various categories"
+                    },
+                    "fastDelivery": {
+                        "title": "Fast Delivery",
+                        "description": "Immediate and guaranteed delivery throughout Yemen"
+                    },
+                    "expertSupport": {
+                        "title": "Expert Support",
+                        "description": "A team of experts to help you choose what's best"
+                    },
+                    "competitivePrices": {
+                        "title": "Competitive Prices",
+                        "description": "Best prices in the Yemeni market"
+                    },
+                    "maintenance": {
+                        "title": "Maintenance Service",
+                        "description": "Maintenance service and technical training on equipment"
+                    }
+                }
+            },
+            "categories": {
+                "title": "Product Categories",
+                "subtitle": "We provide all your medical needs",
+                "medicalEquipment": "Medical Equipment and Devices",
+                "laboratorySupplies": "Laboratory Supplies",
+                "hospitalFurniture": "Hospital Furniture",
+                "surgicalInstruments": "Surgical Instruments",
+                "diagnosticEquipment": "Diagnostic Equipment",
+                "criticalCare": "Critical Care Equipment"
+            },
+            "cta": {
+                "title": "Get the Best Medical Supplies",
+                "description": "Contact us today for a customized quote",
+                "button": "Request a Quote"
+            }
+        },
+        "managementAndOperation": {
+            "metaTitle": "Management and Operation of Health Facilities - Al-Riyadah Al-Wataniya",
+            "metaDescription": "Integrated services for managing and operating health facilities with high efficiency according to the highest global standards and best practices.",
+            "hero": {
+                "title": "Management and Operation of Health Facilities",
+                "subtitle": "Develop and operate health facilities to the highest standards",
+                "description": "We provide comprehensive services for managing and operating hospitals and health centers, focusing on quality, operational efficiency, and patient satisfaction."
+            },
+            "services": {
+                "title": "Management and Operation Services",
+                "subtitle": "Integrated solutions for managing health facilities",
+                "strategicPlanning": {
+                    "title": "Strategic Planning",
+                    "description": "Developing long-term strategies for health institution development"
+                },
+                "operationsManagement": {
+                    "title": "Operations Management",
+                    "description": "Complete daily management of hospital operations"
+                },
+                "qualityControl": {
+                    "title": "Quality Control",
+                    "description": "Continuous monitoring and evaluation systems for services provided"
+                },
+                "staffManagement": {
+                    "title": "Human Resources Management",
+                    "description": "Efficient management of medical and administrative teams"
+                },
+                "financial": {
+                    "title": "Financial Management",
+                    "description": "Budget, finance, and accounting management"
+                },
+                "compliance": {
+                    "title": "Compliance with Standards",
+                    "description": "Ensuring compliance with local and international standards"
+                }
+            },
+            "process": {
+                "title": "Our Process",
+                "subtitle": "A comprehensive approach to health facility management",
+                "step1": "Comprehensive Facility Assessment",
+                "step2": "Strategic Planning Development",
+                "step3": "Systems and Procedures Implementation",
+                "step4": "Training and Development",
+                "step5": "Continuous Monitoring and Evaluation",
+                "step6": "Development and Improvement"
+            },
+            "expertise": {
+                "title": "Our Expertise",
+                "subtitle": "A specialized team in health facility management",
+                "stats": {
+                    "hospitals": "Hospitals",
+                    "yearsExperience": "Years of Experience",
+                    "qualifiedStaff": "Qualified Staff"
+                }
+            },
+            "cta": {
+                "title": "Start Your Hospital Management Project",
+                "description": "Contact us to see how we can help you",
+                "button": "Consult Our Experts"
+            }
+        },
+        "furnishingAndPreparation": {
+            "metaTitle": "Medical Furnishing and Preparation - Al-Riyadah Al-Wataniya",
+            "metaDescription": "Complete furnishing and equipment services for hospitals and health centers with modern furniture and advanced medical equipment according to the latest standards.",
+            "hero": {
+                "title": "Furnishing and Preparation",
+                "subtitle": "Equipping health facilities with the latest equipment and furniture",
+                "description": "We provide integrated services in furnishing and equipping hospitals and health centers, from design and selection to supply and installation."
+            },
+            "capabilities": {
+                "title": "Our Capabilities in Equipment",
+                "subtitle": "We provide everything you need to operate the health facility",
+                "design": {
+                    "title": "Design and Interior Design",
+                    "description": "Comprehensive design of hospital interior spaces",
+                    "services": ["Space Planning", "Interior Design", "Color and Lighting Selection"]
+                },
+                "furnishing": {
+                    "title": "Medical Furniture",
+                    "description": "Specialized medical furniture that is comfortable and safe",
+                    "services": ["Patient Beds", "Medical Desks and Tools", "Reception Room Furniture"]
+                },
+                "equipment": {
+                    "title": "Equipment Preparation",
+                    "description": "Complete preparation with the latest medical devices",
+                    "services": ["Diagnostic Devices", "Surgical Equipment", "Informatics Systems"]
+                },
+                "installation": {
+                    "title": "Installation and Testing",
+                    "description": "Professional installation and comprehensive testing",
+                    "services": ["Mechanical Installation", "Testing and Operation", "Technical Training"]
+                }
+            },
+            "quality": {
+                "title": "Quality Standards",
+                "subtitle": "We adhere to the highest global standards",
+                "standards": {
+                    "title": "Approved Standards",
+                    "description": "All products and services comply with JCI and CBAHI standards"
+                },
+                "modern": {
+                    "title": "Modern Technologies",
+                    "description": "Using the latest technologies and medical equipment"
+                },
+                "customized": {
+                    "title": "Customized Solutions",
+                    "description": "Each project designed according to your specific needs"
+                }
+            },
+            "cta": {
+                "title": "Equip Your Hospital Today",
+                "description": "Contact us to equip your health facility with the best equipment",
+                "button": "Start Your Project"
+            }
+        },
+        "evaluationAndConsultations": {
+            "metaTitle": "Evaluation and Medical Consultations - Al-Riyadah Al-Wataniya",
+            "metaDescription": "Specialized consulting services and comprehensive evaluation of health institutions by certified experts for fundamental performance improvement.",
+            "hero": {
+                "title": "Evaluation and Consultations",
+                "subtitle": "Specialized consultations for developing health facilities",
+                "description": "We provide comprehensive consulting services and specialized evaluation of health institutions to ensure the highest level of quality and efficiency."
+            },
+            "consultationTypes": {
+                "title": "Types of Consultations",
+                "subtitle": "Specialized consulting services in various fields",
+                "operational": {
+                    "title": "Operational Consultations",
+                    "description": "Analysis of current operations and proposal of practical improvements"
+                },
+                "clinical": {
+                    "title": "Clinical Consultations",
+                    "description": "Review of clinical practices and ensuring patient care"
+                },
+                "financial": {
+                    "title": "Financial Consultations",
+                    "description": "Comprehensive financial analysis and improvement of revenues and costs"
+                },
+                "quality": {
+                    "title": "Quality Consultations",
+                    "description": "Quality assessment, accreditation, and compliance assurance"
+                },
+                "technology": {
+                    "title": "Technology Consultations",
+                    "description": "Evaluation and improvement of medical technology systems"
+                },
+                "strategic": {
+                    "title": "Strategic Consultations",
+                    "description": "Strategic planning and institutional development"
+                }
+            },
+            "process": {
+                "title": "Evaluation Process",
+                "subtitle": "Systematic approach to evaluation and improvement",
+                "phase1": {
+                    "title": "Initial Assessment",
+                    "description": "Comprehensive understanding of the institution and its current status"
+                },
+                "phase2": {
+                    "title": "Comprehensive Analysis",
+                    "description": "Detailed analysis of strengths and weaknesses"
+                },
+                "phase3": {
+                    "title": "Solution Proposals",
+                    "description": "Development of comprehensive and specific action plan"
+                },
+                "phase4": {
+                    "title": "Implementation and Support",
+                    "description": "Support for implementing recommendations and follow-up"
+                }
+            },
+            "expertise": {
+                "title": "Expert Team",
+                "subtitle": "Certified consultants with extensive experience",
+                "description": "We provide a team of certified consultants and experts with extensive experience in healthcare and hospital management."
+            },
+            "cta": {
+                "title": "Start Improving Your Hospital",
+                "description": "Book a free consultation with one of our experts",
+                "button": "Request a Consultation"
+            }
+        },
+        "designAndConstruction": {
+            "metaTitle": "Medical Design and Construction - Al-Riyadah Al-Wataniya",
+            "metaDescription": "Integrated design and construction services for hospitals and health facilities from architectural design to full implementation.",
+            "hero": {
+                "title": "Design and Construction",
+                "subtitle": "Building modern and integrated health facilities",
+                "description": "We provide integrated services for designing and building hospitals and health facilities from scratch, focusing on quality, efficiency, and sustainability."
+            },
+            "services": {
+                "title": "Design and Construction Services",
+                "subtitle": "Integrated solutions from concept to operation",
+                "architecture": {
+                    "title": "Architectural Design",
+                    "description": "Integrated architectural design that considers medical standards",
+                    "details": "We work on designing hospitals that consider the latest international standards in medical design"
+                },
+                "engineering": {
+                    "title": "Engineering Works",
+                    "description": "Design of infrastructure and engineering systems",
+                    "details": "Precise design of engineering systems including electrical, mechanical, and medical systems"
+                },
+                "construction": {
+                    "title": "Construction Works",
+                    "description": "Building and executing projects with high quality",
+                    "details": "Precise execution and continuous quality monitoring to ensure building durability"
+                },
+                "integration": {
+                    "title": "Systems Integration",
+                    "description": "Integration of systems and equipment in construction",
+                    "details": "Ensuring seamless integration between infrastructure and medical equipment"
+                }
+            },
+            "projects": {
+                "title": "Our Projects",
+                "subtitle": "Our work speaks for itself",
+                "completed": "Completed Projects",
+                "ongoing": "Projects in Progress",
+                "description": "We are proud of completing a distinguished portfolio of internationally certified health projects"
+            },
+            "standards": {
+                "title": "Construction Standards",
+                "subtitle": "We adhere to the highest quality and safety standards",
+                "safety": "Safety and Compliance",
+                "quality": "Comprehensive Quality Control",
+                "sustainability": "Sustainable Designs",
+                "technology": "Integration of Latest Technologies"
+            },
+            "cta": {
+                "title": "Build Your Future Hospital",
+                "description": "Start your project with us today",
+                "button": "Start the Project"
+            }
+        }
+    }
 }

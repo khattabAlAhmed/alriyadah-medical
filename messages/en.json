@@ -67,6 +67,132 @@
         "internationalStandards": "International Standards",
         "strategicPartnerships": "Strategic Partnerships"
     },
+    "AboutUsPage": {
+        "metaTitle": "About Us - Al-Riyadah Al-Wataniya Trading and Medical Services",
+        "metaDescription": "Learn about Al-Riyadah Al-Wataniya - a team of specialized experts in healthcare facility management with over 15 years of experience following the highest international standards.",
+        "pageTitle": "About Us",
+        "pageSubtitle": "Pioneers in Healthcare Facility Management and Development",
+        "hero": {
+            "title": "Who We Are",
+            "subtitle": "A specialized team combining expertise and professionalism to deliver the best healthcare services",
+            "description": "We are a team of specialized experts in the healthcare sector, combining more than 15 years of practical experience in hospital management and providing integrated health services, especially in complex environments and difficult humanitarian challenges.",
+            "foundedText": "Our company was founded to be a pioneer in the management and operation of health facilities, with a clear goal of raising the quality of healthcare, enhancing efficiency and sustainability of services provided, with special attention to health facilities facing fragility in their health systems.",
+            "standardsText": "We operate according to the highest accredited professional standards, and seek to build strategic partnerships with health institutions and donor agencies in both public and private sectors, to provide practical solutions that create positive and sustainable impact in communities' lives and contribute to improving patient health."
+        },
+        "stats": {
+            "experience": "15+",
+            "experienceLabel": "Years of Experience",
+            "projects": "100+",
+            "projectsLabel": "Successful Projects",
+            "partners": "20+",
+            "partnersLabel": "Strategic Partners",
+            "team": "50+",
+            "teamLabel": "Specialized Experts"
+        },
+        "visionMission": {
+            "sectionTitle": "Our Vision & Mission",
+            "vision": {
+                "title": "Our Vision",
+                "description": "Developing reliable and effective healthcare systems that exceed expectations"
+            },
+            "mission": {
+                "title": "Our Mission",
+                "description": "Providing innovative solutions and high-quality services that enhance the healthcare sector performance and improve community health"
+            },
+            "values": {
+                "title": "Our Values",
+                "reliability": "Reliability",
+                "professionalism": "Professionalism",
+                "innovation": "Innovation"
+            }
+        },
+        "whyChooseUs": {
+            "title": "Why Choose Al-Riyadah?",
+            "subtitle": "We are committed to applying the highest standards of quality and transparency in all stages of work",
+            "features": {
+                "qualitySystem": {
+                    "title": "Performance Monitoring System",
+                    "description": "Internal system for performance monitoring and achieving customer satisfaction"
+                },
+                "safetyProcedures": {
+                    "title": "Safety Procedures",
+                    "description": "Precise procedures to ensure safety, especially in healthcare projects"
+                },
+                "standards": {
+                    "title": "Standards Compliance",
+                    "description": "Keeping up with standards approved by local and international bodies related to quality and compliance"
+                },
+                "experience": {
+                    "title": "Extensive Experience",
+                    "description": "Extensive practical experience and partnerships with international organizations"
+                },
+                "qualified": {
+                    "title": "Specialized Staff",
+                    "description": "Specialized and competent staff in various healthcare fields"
+                },
+                "integrated": {
+                    "title": "Integrated Solutions",
+                    "description": "Integrated solutions from concept to operation"
+                },
+                "certified": {
+                    "title": "Recognized Certifications",
+                    "description": "Nationally recognized training certificates, supported or documented by international bodies"
+                }
+            }
+        },
+        "team": {
+            "title": "Our Team",
+            "description": "Al-Riyadah team includes elite competencies specialized in project management, healthcare services, and institutional development. The team is led by experts with extensive experience working with organizations and healthcare sectors, committed to providing practical and innovative solutions that achieve partners' goals with precision and efficiency.",
+            "expertise": {
+                "management": "Project Management",
+                "healthcare": "Healthcare Services",
+                "development": "Institutional Development",
+                "consulting": "Medical Consulting"
+            }
+        },
+        "excellence": {
+            "title": "Excellence in Healthcare Facility Design",
+            "description": "We pride ourselves on having elite consultants and engineers specialized in designing hospitals and medical facilities according to the highest international standards.",
+            "features": {
+                "planning": {
+                    "title": "Engineering Planning",
+                    "description": "Our team has extensive experience in engineering planning for health facilities, from analyzing project needs and developing initial designs to precise execution"
+                },
+                "standards": {
+                    "title": "Quality Standards",
+                    "description": "We are committed to applying quality and health accreditation standards such as JCI and CBAHI"
+                },
+                "innovation": {
+                    "title": "Innovation & Sustainability",
+                    "description": "Considering the latest trends in smart design, digital transformation, and environmental sustainability"
+                },
+                "efficiency": {
+                    "title": "Operational Efficiency",
+                    "description": "Designs that ensure operational efficiency, patient safety, and medical staff comfort"
+                }
+            }
+        },
+        "sectors": {
+            "title": "Sectors We Serve",
+            "medical": {
+                "title": "Medical Facilities",
+                "description": "Hospitals, health centers, clinics, and pharmacies, through integrated solutions that meet modern healthcare requirements"
+            },
+            "organizations": {
+                "title": "Organizations & Institutions",
+                "description": "Local and international organizations implementing developmental or community projects with tangible impact"
+            },
+            "government": {
+                "title": "Government & Private Entities",
+                "description": "Providing services aligned with sustainable development goals and efficiency and quality standards in implementation"
+            }
+        },
+        "cta": {
+            "title": "Ready to Work With Us?",
+            "description": "We're here to help you achieve your healthcare goals",
+            "button": "Contact Us"
+        }
+    },
     "ServicesSection": {
         "title": "Our Services",
         "subtitle": "Comprehensive solutions for all your healthcare needs",

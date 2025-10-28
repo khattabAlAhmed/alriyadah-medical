@@ -118,6 +118,66 @@
             "heartCenter": "Heart Center - Prince Mohammed bin Salman Hospital"
         }
     },
+    "ContactSection": {
+        "title": "Get in Touch",
+        "subtitle": "For inquiries or future partnerships, we are happy to connect with you through the following channels:",
+        "address": {
+            "label": "Our Locations",
+            "locations": [
+                "Sana'a - Al-Tahrir Street",
+                "Aden - Al-Mansoura - Al-Tas'een Street"
+            ]
+        },
+        "phone": {
+            "label": "Phone Numbers",
+            "numbers": [
+                "+967 02 851166",
+                "+967 780 000 453",
+                "+967 780 201 111"
+            ]
+        },
+        "email": {
+            "label": "Email",
+            "address": "info@alriyadah-medical.org"
+        }
+    },
+    "Footer": {
+        "about": {
+            "title": "About Al Riyadah",
+            "description": "A leading company in healthcare management with over 15 years of experience in operating medical facilities according to the highest international standards."
+        },
+        "quickLinks": {
+            "title": "Quick Links",
+            "home": "Home",
+            "aboutUs": "About Us",
+            "services": "Our Services",
+            "partners": "Our Partners",
+            "contact": "Contact Us"
+        },
+        "services": {
+            "title": "Our Services",
+            "medicalSupplies": "Medical Supplies Provision",
+            "management": "Management and Operation",
+            "furnishing": "Furnishing and Preparation",
+            "evaluation": "Evaluation and Consultations",
+            "design": "Design and Construction"
+        },
+        "contact": {
+            "title": "Contact Information",
+            "address": "Our Locations",
+            "phone": "Phone",
+            "email": "Email"
+        },
+        "social": {
+            "title": "Follow Us",
+            "facebook": "Facebook",
+            "twitter": "Twitter",
+            "linkedin": "LinkedIn",
+            "instagram": "Instagram"
+        },
+        "copyright": "© {year} Al Riyadah Medical. All rights reserved.",
+        "poweredBy": "Developed with care by Al Riyadah Team"
+    },
     "AuthError": {
         "USER_NOT_FOUND": "User not found",
         "FAILED_TO_CREATE_USER": "Failed to create user",

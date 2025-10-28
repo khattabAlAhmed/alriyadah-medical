@@ -21,7 +21,7 @@ const HeroSection = () => {
   const slides = [
     {
       id: 'slide1',
-      link: '/about'
+      link: '/about-us'
     },
     {
       id: 'slide2',

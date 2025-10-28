@@ -4,6 +4,8 @@ import HeroSection from "@/components/sections/HeroSection";
 import AboutUsSection from "@/components/sections/AboutUsSection";
 import ServicesSection from "@/components/sections/ServicesSection";
 import OutPartners from "@/components/sections/OutPartners";
+import ContactSection from "@/components/sections/ContactSection";
+import Footer from "@/components/sections/Footer";
 
 export default function Home() {
   const t = useTranslations('HomePage');
@@ -15,7 +17,9 @@ export default function Home() {
         <AboutUsSection />
         <ServicesSection />
         <OutPartners />
+        <ContactSection />
       </main>
+      <Footer />
     </div>
   );
 }

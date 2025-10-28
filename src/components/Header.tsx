@@ -123,7 +123,7 @@ const Header = () => {
                 {t('home')}
               </Link>
               <Link
-                href="/about"
+                href="/about-us"
                 className="px-4 py-2 text-sm font-medium text-foreground hover:bg-accent rounded-md transition-colors"
                 onClick={() => setIsMobileMenuOpen(false)}
               >

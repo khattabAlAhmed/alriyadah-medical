@@ -267,6 +267,139 @@
             "address": "info@alriyadah-medical.org"
         }
     },
+    "ContactPage": {
+        "metaTitle": "Contact Us - Al-Riyadah Al-Wataniya Trading and Medical Services",
+        "metaDescription": "Get in touch with Al-Riyadah Al-Wataniya. We're here to help with all your inquiries about our medical and healthcare services. Contact us today.",
+        "hero": {
+            "title": "Contact Us",
+            "subtitle": "We're here to answer all your questions",
+            "description": "Whether you're looking for a strategic partnership, need medical consultation, or have any inquiries about our services, our team is ready to help. Contact us today and let's start the journey to success together."
+        },
+        "contactInfo": {
+            "title": "Contact Information",
+            "subtitle": "Reach us through the following channels",
+            "locations": {
+                "title": "Our Locations",
+                "sanaa": {
+                    "city": "Sana'a",
+                    "address": "Al-Tahrir Street",
+                    "landmark": "Near Al-Tahrir Square"
+                },
+                "aden": {
+                    "city": "Aden",
+                    "address": "Al-Mansoura - Al-Tas'een Street",
+                    "landmark": "Opposite Prince Mohammed bin Salman Hospital"
+                }
+            },
+            "phones": {
+                "title": "Phone Numbers",
+                "office": "Main Office",
+                "mobile": "Mobile",
+                "numbers": {
+                    "main": "+967 02 851166",
+                    "mobile1": "+967 780 000 453",
+                    "mobile2": "+967 780 201 111"
+                }
+            },
+            "email": {
+                "title": "Email",
+                "general": "info@alriyadah-medical.org",
+                "support": "support@alriyadah-medical.org",
+                "careers": "careers@alriyadah-medical.org"
+            },
+            "hours": {
+                "title": "Business Hours",
+                "weekdays": "Saturday - Thursday",
+                "weekdaysTime": "8:00 AM - 5:00 PM",
+                "friday": "Friday",
+                "fridayTime": "Closed",
+                "note": "Available for emergencies 24/7"
+            }
+        },
+        "contactForm": {
+            "title": "Send Us a Message",
+            "subtitle": "Fill out the form below and we'll get back to you as soon as possible",
+            "fields": {
+                "firstName": {
+                    "label": "First Name",
+                    "placeholder": "John"
+                },
+                "lastName": {
+                    "label": "Last Name",
+                    "placeholder": "Doe"
+                },
+                "email": {
+                    "label": "Email",
+                    "placeholder": "john@example.com"
+                },
+                "phone": {
+                    "label": "Phone Number",
+                    "placeholder": "+967 7XX XXX XXX"
+                },
+                "company": {
+                    "label": "Company/Organization",
+                    "placeholder": "Your organization name (optional)"
+                },
+                "subject": {
+                    "label": "Subject",
+                    "placeholder": "How can we help you?",
+                    "options": {
+                        "general": "General Inquiry",
+                        "partnership": "Strategic Partnership",
+                        "services": "Services Inquiry",
+                        "support": "Technical Support",
+                        "careers": "Career Opportunities",
+                        "other": "Other"
+                    }
+                },
+                "message": {
+                    "label": "Message",
+                    "placeholder": "Write your message here..."
+                }
+            },
+            "submit": "Send Message",
+            "sending": "Sending...",
+            "success": "Your message has been sent successfully! We'll get back to you soon.",
+            "error": "Sorry, something went wrong. Please try again."
+        },
+        "map": {
+            "title": "Find Us on the Map",
+            "subtitle": "Visit us at any of our offices",
+            "viewOnMaps": "View on Maps",
+            "getDirections": "Get Directions"
+        },
+        "faq": {
+            "title": "Frequently Asked Questions",
+            "subtitle": "Quick answers to common questions",
+            "questions": {
+                "q1": {
+                    "question": "What services do you offer?",
+                    "answer": "We offer a wide range of healthcare services including: medical supplies provision, management and operation of health facilities, furnishing and preparation, evaluation and consultations, and design and construction of medical projects."
+                },
+                "q2": {
+                    "question": "How can I get a consultation?",
+                    "answer": "You can contact us via phone, email, or visit one of our offices in Sana'a or Aden. Our team is ready to provide specialized consultations based on your needs."
+                },
+                "q3": {
+                    "question": "Do you provide services outside Yemen?",
+                    "answer": "Yes, we are open to regional partnerships and projects. We have experience working with international organizations and welcome expanding our services."
+                },
+                "q4": {
+                    "question": "What are your business hours?",
+                    "answer": "Our official business hours are Saturday to Thursday, from 8:00 AM to 5:00 PM. We are available for emergencies 24/7."
+                },
+                "q5": {
+                    "question": "How can I apply for a job?",
+                    "answer": "You can send your CV to careers@alriyadah-medical.org or contact us via the contact form and select 'Career Opportunities' as the subject."
+                }
+            }
+        },
+        "cta": {
+            "title": "Have a Project in Mind?",
+            "description": "Let's discuss how we can help you achieve your goals",
+            "button": "Start the Conversation"
+        }
+    },
     "Footer": {
         "about": {
             "title": "About Al Riyadah",

@@ -92,7 +92,8 @@
                 "title": "التصميم والبناء",
                 "description": "خدمات استشارية متكاملة لتصميم وبناء المشاريع الطبية."
             }
-        }
+        },
+        "readMore": "اقرأ المزيد"
     },
     "Header": {
         "home": "الرئيسية",
@@ -106,6 +107,17 @@
         "furnishingAndPreparation": "التأثيث والتجهيز",
         "evaluationAndConsultations": "التقييم والاستشارات",
         "designAndConstruction": "التصميم والإنشاء"
+    },
+    "OutPartners": {
+        "title": "شركاؤنا",
+        "subtitle": "موثوق به من قبل المؤسسات الصحية الرائدة",
+        "partners": {
+            "moh": "وزارة الصحة والبيئة",
+            "europeanHospital": "المستشفى الأوروبي الحديث",
+            "unicef": "يونيسف منظمة الطفولة",
+            "yemeniGermanHospital": "المستشفى اليمني الألماني",
+            "heartCenter": "مركز القلب مستشفى الأمير محمد بن سلمان"
+        }
     },
     "AuthError": {
         "USER_NOT_FOUND": "المستخدم غير موجود",

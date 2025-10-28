@@ -3,6 +3,7 @@ import Header from "@/components/Header";
 import HeroSection from "@/components/sections/HeroSection";
 import AboutUsSection from "@/components/sections/AboutUsSection";
 import ServicesSection from "@/components/sections/ServicesSection";
+import OutPartners from "@/components/sections/OutPartners";
 
 export default function Home() {
   const t = useTranslations('HomePage');
@@ -13,6 +14,7 @@ export default function Home() {
         <HeroSection />
         <AboutUsSection />
         <ServicesSection />
+        <OutPartners />
       </main>
     </div>
   );

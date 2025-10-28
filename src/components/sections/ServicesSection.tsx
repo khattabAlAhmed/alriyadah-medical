@@ -10,6 +10,9 @@ import {
   Hammer 
 } from 'lucide-react'
 import { Card } from '@/components/ui/card'
+import { BackgroundRippleEffect } from '@/components/ui/background-ripple-effect'
+import { Button } from '@/components/ui/button'
+import { Link } from '@/i18n/navigation'
 
 const ServicesSection = () => {
   const t = useTranslations('ServicesSection')
@@ -39,33 +42,41 @@ const ServicesSection = () => {
     {
       icon: Package,
       key: 'medicalSupplies',
-      gradient: 'bg-linear-to-br from-emerald-500 to-teal-600'
+      gradient: 'bg-linear-to-br from-emerald-500 to-teal-600',
+      route: 'medicalSuppliesProvision'
     },
     {
       icon: Building2,
       key: 'management',
-      gradient: 'bg-linear-to-br from-blue-500 to-cyan-600'
+      gradient: 'bg-linear-to-br from-blue-500 to-cyan-600',
+      route: 'managementAndOperation'
     },
     {
       icon: Layout,
       key: 'furnishing',
-      gradient: 'bg-linear-to-br from-purple-500 to-pink-600'
+      gradient: 'bg-linear-to-br from-purple-500 to-pink-600',
+      route: 'furnishingAndPreparation'
     },
     {
       icon: ClipboardCheck,
       key: 'evaluation',
-      gradient: 'bg-linear-to-br from-orange-500 to-red-600'
+      gradient: 'bg-linear-to-br from-orange-500 to-red-600',
+      route: 'evaluationAndConsultations'
     },
     {
       icon: Hammer,
       key: 'design',
-      gradient: 'bg-linear-to-br from-green-500 to-emerald-600'
+      gradient: 'bg-linear-to-br from-green-500 to-emerald-600',
+      route: 'designAndConstruction'
     }
   ]
 
   return (
-    <section className="relative py-16 md:py-24 lg:py-32 bg-muted/30">
-      <div className="container mx-auto px-4 sm:px-6 lg:px-36">
+    <section className="relative py-16 md:py-24 lg:py-32 bg-muted/30 overflow-hidden">
+      {/* Background Ripple Effect */}
+      <BackgroundRippleEffect rows={8} cols={27} cellSize={56} />
+      
+      <div className="container mx-auto px-4 sm:px-6 lg:px-36 relative z-10">
         {/* Section Header */}
         <motion.header
           initial={{ opacity: 0, y: -20 }}
@@ -140,9 +151,16 @@ const ServicesSection = () => {
                   </h3>
 
                   {/* Service Description */}
-                  <p className="text-base md:text-lg leading-relaxed text-muted-foreground">
+                  <p className="text-base md:text-lg leading-relaxed text-muted-foreground mb-4">
                     {t(`services.${service.key}.description`)}
                   </p>
+
+                  {/* Read More Button */}
+                  <Button asChild variant="outline" size="sm" className="group-hover:border-primary group-hover:text-primary transition-colors mt-auto">
+                    <Link href={`/services/${service.route}`}>
+                      {t('readMore')} →
+                    </Link>
+                  </Button>
 
                   {/* Hover Effect Indicator */}
                   <div className="mt-4 h-1 bg-primary/0 group-hover:bg-primary/30 transition-all duration-300 rounded-full" />

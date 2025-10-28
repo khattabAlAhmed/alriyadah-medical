@@ -91,7 +91,8 @@
                 "title": "Design and Construction",
                 "description": "Integrated consulting services for the design and construction of medical projects."
             }
-        }
+        },
+        "readMore": "Read More"
     },
     "Header": {
         "home": "Home",
@@ -105,6 +106,17 @@
         "furnishingAndPreparation": "Furnishing and Preparation",
         "evaluationAndConsultations": "Evaluation and Consultations",
         "designAndConstruction": "Design and Construction"
+    },
+    "OutPartners": {
+        "title": "Our Partners",
+        "subtitle": "Trusted by leading healthcare organizations",
+        "partners": {
+            "moh": "Ministry of Health and Environment",
+            "europeanHospital": "Modern European Hospital",
+            "unicef": "UNICEF - Children's Organization",
+            "yemeniGermanHospital": "Yemeni-German Hospital",
+            "heartCenter": "Heart Center - Prince Mohammed bin Salman Hospital"
+        }
     },
     "AuthError": {
         "USER_NOT_FOUND": "User not found",

@@ -50,7 +50,7 @@ const Header = () => {
             <Link href="/" className="px-4 py-2 text-sm font-medium text-foreground hover:text-primary transition-colors">
               {t('home')}
             </Link>
-            <Link href="/about" className="px-4 py-2 text-sm font-medium text-foreground hover:text-primary transition-colors">
+            <Link href="/about-us" className="px-4 py-2 text-sm font-medium text-foreground hover:text-primary transition-colors">
               {t('aboutUs')}
             </Link>
             
@@ -82,7 +82,7 @@ const Header = () => {
             <Link href="/products" className="px-4 py-2 text-sm font-medium text-foreground hover:text-primary transition-colors">
               {t('products')}
             </Link>
-            <Link href="/news" className="px-4 py-2 text-sm font-medium text-foreground hover:text-primary transition-colors">
+            <Link href="/blog" className="px-4 py-2 text-sm font-medium text-foreground hover:text-primary transition-colors">
               {t('news')}
             </Link>
             <Link href="/contact" className="px-4 py-2 text-sm font-medium text-foreground hover:text-primary transition-colors">
@@ -166,7 +166,7 @@ const Header = () => {
                 {t('products')}
               </Link>
               <Link
-                href="/news"
+                href="/blog"
                 className="px-4 py-2 text-sm font-medium text-foreground hover:bg-accent rounded-md transition-colors"
                 onClick={() => setIsMobileMenuOpen(false)}
               >

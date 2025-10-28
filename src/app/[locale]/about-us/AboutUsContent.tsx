@@ -24,7 +24,6 @@ import {
 import { Card } from '@/components/ui/card'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
-import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs'
 import { Separator } from '@/components/ui/separator'
 import { WavyBackground } from '@/components/ui/wavy-background'
 import { Link } from '@/i18n/navigation'

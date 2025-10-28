@@ -437,6 +437,32 @@
         "copyright": "© {year} Al Riyadah Medical. All rights reserved.",
         "poweredBy": "Developed with care by Al Riyadah Team"
     },
+    "BlogPage": {
+        "metaTitle": "Blog - Al-Riyadah Al-Wataniya Trading and Medical Services",
+        "metaDescription": "Read the latest articles and news about healthcare, medical facility management, and modern medical technology",
+        "hero": {
+            "title": "Al-Riyadah Blog",
+            "subtitle": "Insights and Ideas from the Healthcare World",
+            "description": "Discover the latest articles, research, and developments in healthcare and medical facility management",
+            "searchPlaceholder": "Search articles...",
+            "search": "Search"
+        },
+        "allPosts": "All Posts",
+        "readMore": "Read More",
+        "readingTime": "Reading Time",
+        "minutesRead": "min read",
+        "publishedOn": "Published on",
+        "by": "by",
+        "category": "Category",
+        "tags": "Tags",
+        "relatedPosts": "Related Posts",
+        "moreFrom": "More from",
+        "share": "Share",
+        "views": "views",
+        "toc": "Table of Contents",
+        "backToBlog": "Back to Blog",
+        "noPosts": "No posts available at the moment"
+    },
     "AuthError": {
         "USER_NOT_FOUND": "User not found",
         "FAILED_TO_CREATE_USER": "Failed to create user",

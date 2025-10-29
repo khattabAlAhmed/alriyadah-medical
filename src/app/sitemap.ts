@@ -1,7 +1,7 @@
 import type { MetadataRoute } from 'next'
 import { getAllPosts } from '@/lib/mock-blog-data'
 
-const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://alriyadah.com'
+const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.alriyadah-medical.com'
 
 const locales = ['ar', 'en']
 

@@ -85,7 +85,7 @@ const AboutUsContent = () => {
   return (
     <main className="min-h-screen">
       {/* Hero Section */}
-      <section className="relative overflow-hidden">
+      <section className="relative overflow-hidden dark">
         <WavyBackground
           containerClassName="relative py-20 md:py-32 lg:py-40 min-h-[600px] bg-background"
           className="w-full max-w-7xl"

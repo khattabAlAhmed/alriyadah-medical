@@ -79,9 +79,9 @@ const Header = () => {
               </div>
             </div>
 
-            <Link href="/products" className="px-4 py-2 text-sm font-medium text-foreground hover:text-primary transition-colors">
+            {/* <Link href="/products" className="px-4 py-2 text-sm font-medium text-foreground hover:text-primary transition-colors">
               {t('products')}
-            </Link>
+            </Link> */}
             <Link href="/blog" className="px-4 py-2 text-sm font-medium text-foreground hover:text-primary transition-colors">
               {t('news')}
             </Link>
@@ -158,13 +158,13 @@ const Header = () => {
                 )}
               </div>
 
-              <Link
+              {/* <Link
                 href="/products"
                 className="px-4 py-2 text-sm font-medium text-foreground hover:bg-accent rounded-md transition-colors"
                 onClick={() => setIsMobileMenuOpen(false)}
               >
                 {t('products')}
-              </Link>
+              </Link> */}
               <Link
                 href="/blog"
                 className="px-4 py-2 text-sm font-medium text-foreground hover:bg-accent rounded-md transition-colors"

@@ -11,27 +11,27 @@ const OutPartners = () => {
     {
       id: "moh",
       name: t("partners.moh"),
-      logo: "/assets/images/logo.svg",
+      logo: "/assets/images/moh-logo.png",
     },
     {
       id: "europeanHospital",
       name: t("partners.europeanHospital"),
-      logo: "/assets/images/logo.svg",
+      logo: "/assets/images/meh-logo.png",
     },
     {
       id: "unicef",
       name: t("partners.unicef"),
-      logo: "/assets/images/logo.svg",
+      logo: "/assets/images/unicef.png",
     },
     {
       id: "yemeniGermanHospital",
       name: t("partners.yemeniGermanHospital"),
-      logo: "/assets/images/logo.svg",
+      logo: "/assets/images/ygh-logo.png",
     },
     {
       id: "heartCenter",
       name: t("partners.heartCenter"),
-      logo: "/assets/images/logo.svg",
+      logo: "/assets/images/pmbsh-logo.png",
     },
   ];
 

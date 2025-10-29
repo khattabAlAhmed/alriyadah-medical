@@ -49,7 +49,8 @@ const AboutUsSection = () => {
   ]
 
   return (
-    <section className="relative">
+    //it should be always dark mode
+    <section className="relative dark">
       <WavyBackground
         containerClassName="relative py-16 md:py-24 lg:py-32 min-h-[800px] bg-background"
         className="w-full max-w-7xl"

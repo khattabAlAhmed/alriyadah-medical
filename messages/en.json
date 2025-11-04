@@ -435,8 +435,26 @@
             "linkedin": "LinkedIn",
             "instagram": "Instagram"
         },
-        "copyright": "© {year} Al Riyadah Medical. All rights reserved.",
-        "poweredBy": "Developed with care by Al Riyadah Team"
+        "copyright": "© {year} Al Riyadah Al-Wataniya Trading and Medical Services. All rights reserved.",
+        "poweredBy": "Developed with care by Al Riyadah Team",
+        "builtWithLove": "Built with Love By KAZ",
+        "developerCard": {
+            "name": "Khattab Ahmed",
+            "bio": "Full-stack developer passionate about building modern, accessible web applications",
+            "email": "Khattabz2050@gmail.com",
+            "phone": "+967777841140",
+            "website": "https://kaz.dev",
+            "socialLinks": {
+                "github": "https://github.com/khattabahmed",
+                "linkedin": "https://linkedin.com/in/khattabahmed",
+                "instagram": "https://instagram.com/khattabahmed",
+                "twitter": "https://twitter.com/khattabahmed"
+            },
+            "copySuccess": "Copied to clipboard!",
+            "copyError": "Failed to copy",
+            "copyEmail": "Copy email",
+            "copyPhone": "Copy phone number"
+        }
     },
     "BlogPage": {
         "metaTitle": "Blog - Al-Riyadah Al-Wataniya Trading and Medical Services",

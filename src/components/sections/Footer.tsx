@@ -5,6 +5,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { Link as LinkNavigation } from "@/i18n/navigation";
 import { Separator } from "@/components/ui/separator";
+import { HoverCard } from "@/components/ui/hover-card";
+import DeveloperCard from "@/components/sections/DeveloperCard";
 import { 
   Facebook, 
   Twitter, 
@@ -227,9 +229,21 @@ const Footer = () => {
           <p className="text-xs sm:text-sm text-muted-foreground text-center sm:text-left">
             {t("copyright", { year: currentYear })}
           </p>
-          <p className="text-xs sm:text-sm text-muted-foreground text-center sm:text-right">
-            {t("poweredBy")}
-          </p>
+          <div className="flex flex-col sm:flex-row items-center gap-4">
+            {/* <p className="text-xs sm:text-sm text-muted-foreground text-center sm:text-right">
+              {t("poweredBy")}
+            </p> */}
+            <HoverCard
+              content={<DeveloperCard />}
+              side="top"
+              align="center"
+              className="inline-block"
+            >
+              <span className="text-xs sm:text-sm text-muted-foreground hover:text-primary transition-colors cursor-pointer">
+                {t("builtWithLove")}
+              </span>
+            </HoverCard>
+          </div>
         </div>
       </div>
     </footer>

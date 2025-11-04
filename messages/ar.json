@@ -436,8 +436,26 @@
             "linkedin": "لينكد إن",
             "instagram": "انستغرام"
         },
-        "copyright": "© {year} الريادة الطبية. جميع الحقوق محفوظة.",
-        "poweredBy": "تم التطوير بعناية من قبل فريق الريادة"
+        "copyright": "© {year} الريادة الوطنية للخدمات الطبية والتجارة. جميع الحقوق محفوظة.",
+        "poweredBy": "تم التطوير بعناية من قبل فريق الريادة",
+        "builtWithLove": "صُنع بحب بواسطة KAZ",
+        "developerCard": {
+            "name": "خطاب أحمد",
+            "bio": "مطور Full-stack شغوف ببناء تطبيقات ويب حديثة ومتاحة للجميع",
+            "email": "Khattabz2050@gmail.com",
+            "phone": "+967777841140",
+            "website": "https://kaz.dev",
+            "socialLinks": {
+                "github": "https://github.com/khattabahmed",
+                "linkedin": "https://linkedin.com/in/khattabahmed",
+                "instagram": "https://instagram.com/khattabahmed",
+                "twitter": "https://twitter.com/khattabahmed"
+            },
+            "copySuccess": "تم النسخ إلى الحافظة!",
+            "copyError": "فشل النسخ",
+            "copyEmail": "نسخ البريد الإلكتروني",
+            "copyPhone": "نسخ رقم الهاتف"
+        }
     },
     "BlogPage": {
         "metaTitle": "المدونة - الريادة الوطنية للخدمات الطبية والتجارة",

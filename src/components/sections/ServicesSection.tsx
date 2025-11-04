@@ -43,31 +43,31 @@ const ServicesSection = () => {
       icon: Hammer,
       key: 'design',
       gradient: 'bg-linear-to-br from-green-500 to-emerald-600',
-      route: 'designAndConstruction'
+      route: 'design-and-construction'
     },
     {
       icon: ClipboardCheck,
       key: 'evaluation',
       gradient: 'bg-linear-to-br from-orange-500 to-red-600',
-      route: 'evaluationAndConsultations'
+      route: 'evaluation-and-consultations'
     },
     {
       icon: Layout,
       key: 'furnishing',
       gradient: 'bg-linear-to-br from-purple-500 to-pink-600',
-      route: 'furnishingAndPreparation'
+      route: 'furnishing-and-preparation'
     },
     {
       icon: Building2,
       key: 'management',
       gradient: 'bg-linear-to-br from-blue-500 to-cyan-600',
-      route: 'managementAndOperation'
+      route: 'management-and-operation'
     },
     {
       icon: Package,
       key: 'medicalSupplies',
       gradient: 'bg-linear-to-br from-emerald-500 to-teal-600',
-      route: 'medicalSuppliesProvision'
+      route: 'medical-supplies-provision'
     }
   ]
 

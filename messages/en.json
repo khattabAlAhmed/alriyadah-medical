@@ -6,18 +6,18 @@
     },
     "HeroSection": {
         "slide1": {
-            "title": "Leading Healthcare Excellence",
-            "description": "Over 15 years of experience in managing and operating medical facilities with world-class standards.",
+            "title": "Leading in Medical Engineering Consultations and Hospital Construction",
+            "description": "Over 15 years of experience in medical engineering consultations and building, equipping, furnishing, and rehabilitating hospitals according to the highest international standards.",
             "cta": "Learn More"
         },
         "slide2": {
-            "title": "Complete Solutions from Concept to Operation",
-            "description": "From design and furnishing to management — we deliver integrated healthcare solutions with quality and sustainability.",
+            "title": "Integrated Solutions for Building, Equipping, Furnishing, and Rehabilitating Hospitals",
+            "description": "From design and construction to equipping, furnishing, and rehabilitation — we deliver comprehensive services that ensure quality and sustainability according to the highest international standards.",
             "cta": "View Services"
         },
         "slide3": {
-            "title": "Towards Reliable and Effective Healthcare",
-            "description": "Building healthcare systems that exceed expectations and enhance community well-being.",
+            "title": "Towards Modern and Integrated Hospitals",
+            "description": "We work to build, equip, furnish, and rehabilitate hospitals that exceed expectations and enhance community health through specialized medical engineering consultations.",
             "cta": "Contact Us"
         }
     },
@@ -60,9 +60,9 @@
     },
     "AboutUsSection": {
         "title": "Who We Are",
-        "intro": "We are a team of specialized experts in the healthcare sector, combining more than 15 years of practical experience in hospital management and providing integrated health services, especially in complex environments and difficult humanitarian challenges.",
-        "mission": "Our company was founded to be a pioneer in the management and operation of health facilities, with a clear goal of raising the quality of healthcare, enhancing the efficiency of the services provided, and ensuring their sustainability in all health facilities, with special attention to areas facing fragility in their health systems.",
-        "approach": "We operate according to the highest accredited professional standards, and we seek to build strategic partnerships with health institutions, donor agencies, and both the public and private sectors, to provide practical solutions that meet the needs of communities and contribute to achieving a positive and sustainable impact on the lives of patients.",
+        "intro": "We are a team of specialized experts in medical engineering consultations and building, equipping, furnishing, and rehabilitating hospitals. We combine more than 15 years of practical experience in managing and developing health facilities according to the highest international standards.",
+        "mission": "Our company was founded to be a pioneer in medical engineering consultations and building, equipping, furnishing, and rehabilitating hospitals, with a clear goal of raising the quality of healthcare, enhancing the efficiency of services provided, and ensuring their sustainability in all health facilities.",
+        "approach": "We operate according to the highest accredited professional standards in medical engineering consultations and health facility construction. We seek to build strategic partnerships with health institutions, donor agencies, and both the public and private sectors, to provide integrated solutions in building, equipping, furnishing, and rehabilitating hospitals.",
         "yearsExperience": "Years of Experience",
         "internationalStandards": "International Standards",
         "strategicPartnerships": "Strategic Partnerships"
@@ -197,25 +197,25 @@
         "title": "Our Services",
         "subtitle": "Comprehensive solutions for all your healthcare needs",
         "services": {
-            "medicalSupplies": {
-                "title": "Medical Supplies Provision",
-                "description": "Providing high-quality medical equipment and devices to the Yemeni market."
+            "design": {
+                "title": "Design and Construction",
+                "description": "Building, equipping, furnishing, and rehabilitating hospitals and health facilities according to the highest international standards."
             },
-            "management": {
-                "title": "Management and Operation of Health Facilities",
-                "description": "Operating and managing health projects efficiently according to accredited standards."
+            "evaluation": {
+                "title": "Evaluation and Consultations",
+                "description": "Specialized medical engineering consultations for evaluating and improving health facilities with high efficiency."
             },
             "furnishing": {
                 "title": "Furnishing and Preparation",
                 "description": "Equipping health facilities with the necessary furniture and equipment professionally and accurately."
             },
-            "evaluation": {
-                "title": "Evaluation and Consultations",
-                "description": "Offering specialized evaluations and consultations to improve the performance of health services."
+            "management": {
+                "title": "Management and Operation of Health Facilities",
+                "description": "Operating and managing health projects efficiently according to accredited standards."
             },
-            "design": {
-                "title": "Design and Construction",
-                "description": "Integrated consulting services for the design and construction of medical projects."
+            "medicalSupplies": {
+                "title": "Medical Supplies Provision",
+                "description": "Providing high-quality medical equipment and devices to the Yemeni market."
             }
         },
         "readMore": "Read More"
@@ -231,7 +231,8 @@
         "managementAndOperation": "Management and Operation of Health Facilities",
         "furnishingAndPreparation": "Furnishing and Preparation",
         "evaluationAndConsultations": "Evaluation and Consultations",
-        "designAndConstruction": "Design and Construction"
+        "designAndConstruction": "Design and Construction",
+        "allServices": "All Services"
     },
     "OutPartners": {
         "title": "Our Partners",
@@ -672,12 +673,12 @@
             }
         },
         "evaluationAndConsultations": {
-            "metaTitle": "Evaluation and Medical Consultations - Al-Riyadah Al-Wataniya",
-            "metaDescription": "Specialized consulting services and comprehensive evaluation of health institutions by certified experts for fundamental performance improvement.",
+            "metaTitle": "Medical Engineering Consultations - Al-Riyadah Al-Wataniya",
+            "metaDescription": "Specialized medical engineering consultations and comprehensive evaluation of health institutions by certified experts for fundamental performance and efficiency improvement.",
             "hero": {
                 "title": "Evaluation and Consultations",
-                "subtitle": "Specialized consultations for developing health facilities",
-                "description": "We provide comprehensive consulting services and specialized evaluation of health institutions to ensure the highest level of quality and efficiency."
+                "subtitle": "Specialized Medical Engineering Consultations",
+                "description": "We provide specialized medical engineering consultations and comprehensive evaluation of health institutions by certified experts to ensure the highest level of quality and efficiency."
             },
             "consultationTypes": {
                 "title": "Types of Consultations",
@@ -740,11 +741,11 @@
         },
         "designAndConstruction": {
             "metaTitle": "Medical Design and Construction - Al-Riyadah Al-Wataniya",
-            "metaDescription": "Integrated design and construction services for hospitals and health facilities from architectural design to full implementation.",
+            "metaDescription": "Integrated services for building, equipping, furnishing, and rehabilitating hospitals and health facilities from architectural design to full implementation according to the highest international standards.",
             "hero": {
                 "title": "Design and Construction",
-                "subtitle": "Building modern and integrated health facilities",
-                "description": "We provide integrated services for designing and building hospitals and health facilities from scratch, focusing on quality, efficiency, and sustainability."
+                "subtitle": "Building, equipping, furnishing, and rehabilitating hospitals",
+                "description": "We provide integrated services for building, equipping, furnishing, and rehabilitating hospitals and health facilities from scratch, focusing on quality, efficiency, and sustainability according to the highest international standards."
             },
             "services": {
                 "title": "Design and Construction Services",

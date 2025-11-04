@@ -40,22 +40,10 @@ const ServicesSection = () => {
 
   const services = [
     {
-      icon: Package,
-      key: 'medicalSupplies',
-      gradient: 'bg-linear-to-br from-emerald-500 to-teal-600',
-      route: 'medicalSuppliesProvision'
-    },
-    {
-      icon: Building2,
-      key: 'management',
-      gradient: 'bg-linear-to-br from-blue-500 to-cyan-600',
-      route: 'managementAndOperation'
-    },
-    {
-      icon: Layout,
-      key: 'furnishing',
-      gradient: 'bg-linear-to-br from-purple-500 to-pink-600',
-      route: 'furnishingAndPreparation'
+      icon: Hammer,
+      key: 'design',
+      gradient: 'bg-linear-to-br from-green-500 to-emerald-600',
+      route: 'designAndConstruction'
     },
     {
       icon: ClipboardCheck,
@@ -64,10 +52,22 @@ const ServicesSection = () => {
       route: 'evaluationAndConsultations'
     },
     {
-      icon: Hammer,
-      key: 'design',
-      gradient: 'bg-linear-to-br from-green-500 to-emerald-600',
-      route: 'designAndConstruction'
+      icon: Layout,
+      key: 'furnishing',
+      gradient: 'bg-linear-to-br from-purple-500 to-pink-600',
+      route: 'furnishingAndPreparation'
+    },
+    {
+      icon: Building2,
+      key: 'management',
+      gradient: 'bg-linear-to-br from-blue-500 to-cyan-600',
+      route: 'managementAndOperation'
+    },
+    {
+      icon: Package,
+      key: 'medicalSupplies',
+      gradient: 'bg-linear-to-br from-emerald-500 to-teal-600',
+      route: 'medicalSuppliesProvision'
     }
   ]
 

@@ -24,11 +24,12 @@ const Header = () => {
   }
 
   const serviceItems = [
-    { key: 'medicalSuppliesProvision', href: 'medical-supplies-provision' },
-    { key: 'managementAndOperation', href: 'management-and-operation' },
-    { key: 'furnishingAndPreparation', href: 'furnishing-and-preparation' },
+    { key: 'allServices', href: '' },
+    { key: 'designAndConstruction', href: 'design-and-construction' },
     { key: 'evaluationAndConsultations', href: 'evaluation-and-consultations' },
-    { key: 'designAndConstruction', href: 'design-and-construction' }
+    { key: 'furnishingAndPreparation', href: 'furnishing-and-preparation' },
+    { key: 'managementAndOperation', href: 'management-and-operation' },
+    { key: 'medicalSuppliesProvision', href: 'medical-supplies-provision' }
   ]
 
   return (

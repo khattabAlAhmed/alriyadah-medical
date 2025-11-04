@@ -8,6 +8,7 @@ import { useTranslations } from 'next-intl'
 import { useState } from 'react'
 import { MenuIcon, XIcon, ChevronDownIcon } from 'lucide-react'
 import { Button } from './ui/button'
+import { Separator } from './ui/separator'
 
 const Header = () => {
   const t = useTranslations('Header')
@@ -97,9 +98,7 @@ const Header = () => {
           </div>
 
           {/* Mobile Menu Button */}
-          <div className="lg:hidden flex items-center gap-2">
-            <LanguageSwitch />
-            <ModeToggler />
+          <div className="lg:hidden flex items-center">
             <Button
               variant="ghost"
               size="icon"
@@ -114,6 +113,12 @@ const Header = () => {
         {/* Mobile Menu */}
         {isMobileMenuOpen && (
           <div className="lg:hidden py-4 border-t border-border">
+            {/* Language and Theme Controls */}
+            <div className="flex items-center justify-center gap-4 px-4 pb-4">
+              <LanguageSwitch />
+              <ModeToggler />
+            </div>
+            <Separator className="mb-4" />
             <nav className="flex flex-col space-y-2">
               <Link
                 href="/"

@@ -36,6 +36,7 @@ export const WavyBackground = ({
     ctx: any,
     canvas: any;
   const canvasRef = useRef<HTMLCanvasElement>(null);
+  const resizeObserverRef = useRef<ResizeObserver | null>(null);
   const { theme } = useTheme();
   const getSpeed = () => {
     switch (speed) {
@@ -50,16 +51,33 @@ export const WavyBackground = ({
 
   const init = () => {
     canvas = canvasRef.current;
+    if (!canvas) return;
     ctx = canvas.getContext("2d");
+    if (!ctx) return;
+    
+    // Get container element to determine height
+    const container = canvas.parentElement;
+    const containerHeight = container ? container.scrollHeight || container.clientHeight : window.innerHeight;
+    
     w = ctx.canvas.width = window.innerWidth;
-    h = ctx.canvas.height = window.innerHeight;
+    h = ctx.canvas.height = containerHeight || window.innerHeight;
     ctx.filter = `blur(${blur}px)`;
     nt = 0;
-    window.onresize = function () {
+    
+    const handleResize = () => {
+      const newContainerHeight = container ? container.scrollHeight || container.clientHeight : window.innerHeight;
       w = ctx.canvas.width = window.innerWidth;
-      h = ctx.canvas.height = window.innerHeight;
+      h = ctx.canvas.height = newContainerHeight || window.innerHeight;
       ctx.filter = `blur(${blur}px)`;
     };
+    
+    window.onresize = handleResize;
+    // Also handle resize observer for container size changes
+    if (container && typeof ResizeObserver !== 'undefined') {
+      resizeObserverRef.current = new ResizeObserver(handleResize);
+      resizeObserverRef.current.observe(container);
+    }
+    
     render();
   };
 
@@ -95,9 +113,18 @@ export const WavyBackground = ({
   };
 
   useEffect(() => {
-    init();
+    // Use requestAnimationFrame to ensure DOM is ready
+    const frameId = requestAnimationFrame(() => {
+      init();
+    });
+    
     return () => {
+      cancelAnimationFrame(frameId);
       cancelAnimationFrame(animationId);
+      if (resizeObserverRef.current) {
+        resizeObserverRef.current.disconnect();
+      }
+      window.onresize = null;
     };
   }, []);
 
@@ -114,7 +141,7 @@ export const WavyBackground = ({
   return (
     <div
       className={cn(
-        "h-screen flex flex-col items-center justify-center",
+        "flex flex-col items-center justify-center",
         containerClassName
       )}
     >

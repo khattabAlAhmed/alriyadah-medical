@@ -20,21 +20,6 @@ export default function ServicesContent() {
 
   const services = [
     {
-      key: 'medicalSuppliesProvision',
-      icon: Package,
-      href: 'medical-supplies-provision',
-    },
-    {
-      key: 'managementAndOperation',
-      icon: Building2,
-      href: 'management-and-operation',
-    },
-    {
-      key: 'furnishingAndPreparation',
-      icon: Layout,
-      href: 'furnishing-and-preparation',
-    },
-    {
       key: 'evaluationAndConsultations',
       icon: ClipboardCheck,
       href: 'evaluation-and-consultations',
@@ -43,6 +28,21 @@ export default function ServicesContent() {
       key: 'designAndConstruction',
       icon: Hammer,
       href: 'design-and-construction',
+    },
+    {
+      key: 'furnishingAndPreparation',
+      icon: Layout,
+      href: 'furnishing-and-preparation',
+    },
+    {
+      key: 'managementAndOperation',
+      icon: Building2,
+      href: 'management-and-operation',
+    },
+    {
+      key: 'medicalSuppliesProvision',
+      icon: Package,
+      href: 'medical-supplies-provision',
     }
   ]
 

@@ -492,8 +492,8 @@
         "USER_ALREADY_EXISTS_USE_ANOTHER_EMAIL": "User already exists. Use another email."
     },
     "ServicePages": {
-        "metaTitle": "Our Services - Al-Riyadah Al-Wataniya",
-        "metaDescription": "Discover our integrated services for managing and operating health facilities",
+        "metaTitle": "Medical Engineering Consultations and Hospital Building, Equipping, Furnishing & Rehabilitation - Al-Riyadah Al-Wataniya",
+        "metaDescription": "Specialized medical engineering consultations and integrated solutions for building, equipping, furnishing, and rehabilitating hospitals and health facilities according to the highest international standards",
         "hero": {
             "title": "Our Services",
             "subtitle": "Integrated and comprehensive solutions for all your health needs"
@@ -554,7 +554,7 @@
             "cta": {
                 "title": "Get the Best Medical Supplies",
                 "description": "Contact us today for a customized quote",
-                "button": "Request a Quote"
+                "button": "Read More"
             }
         },
         "managementAndOperation": {
@@ -615,7 +615,7 @@
             "cta": {
                 "title": "Start Your Hospital Management Project",
                 "description": "Contact us to see how we can help you",
-                "button": "Consult Our Experts"
+                "button": "Read More"
             }
         },
         "furnishingAndPreparation": {
@@ -669,7 +669,7 @@
             "cta": {
                 "title": "Equip Your Hospital Today",
                 "description": "Contact us to equip your health facility with the best equipment",
-                "button": "Start Your Project"
+                "button": "Read More"
             }
         },
         "evaluationAndConsultations": {
@@ -736,11 +736,11 @@
             "cta": {
                 "title": "Start Improving Your Hospital",
                 "description": "Book a free consultation with one of our experts",
-                "button": "Request a Consultation"
+                "button": "Read More"
             }
         },
         "designAndConstruction": {
-            "metaTitle": "Medical Design and Construction - Al-Riyadah Al-Wataniya",
+            "metaTitle": "Building, Equipping, Furnishing, and Rehabilitating Hospitals - Al-Riyadah Al-Wataniya",
             "metaDescription": "Integrated services for building, equipping, furnishing, and rehabilitating hospitals and health facilities from architectural design to full implementation according to the highest international standards.",
             "hero": {
                 "title": "Design and Construction",
@@ -789,7 +789,7 @@
             "cta": {
                 "title": "Build Your Future Hospital",
                 "description": "Start your project with us today",
-                "button": "Start the Project"
+                "button": "Read More"
             }
         }
     }

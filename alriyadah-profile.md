@@ -2,7 +2,7 @@
 
 AL-RIYADA AL-WATANIYA
 Trading and Medical Services
-الريادة الوطنية للتجارة والخدمات الطبية riadah.net
+الريادة الوطنية للخدمات الطبية والتجارة riadah.net
 
 Company Profile
 

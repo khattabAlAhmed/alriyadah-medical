@@ -20,12 +20,12 @@ type Props = {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
   const metaTitle = locale === 'ar' 
-    ? "الريادة الوطنية للتجارة والخدمات الطبية - إدارة المنشآت الصحية"
-    : "Al-Riyadah Al-Wataniya - Healthcare Facility Management";
+    ? "الريادة الوطنية للخدمات الطبية والتجارة"
+    : "Al-Riyadah Al-Wataniya For Medical Services and Trade";
   
   const metaDescription = locale === 'ar'
-    ? "شركة رائدة في إدارة المنشآت الصحية بخبرة تتجاوز 15 عامًا. نقدم خدمات متكاملة تشمل التصميم، التشغيل، التجهيز، والاستشارات الطبية."
-    : "A leading healthcare facility management company with over 15 years of experience. We provide integrated services including design, operation, furnishing, and medical consultations.";
+    ? "شركة رائدة في الاستشارات الهندسية الطبية وبناء وتجهيز وتأثيث وإعادة تأهيل المستشفيات بخبرة تتجاوز 15 عامًا. نقدم خدمات متكاملة تشمل الاستشارات الهندسية الطبية وبناء وتجهيز وتأثيث وإعادة تأهيل المستشفيات."
+    : "A leading company in medical engineering consultations and building, equipping, furnishing, and rehabilitating hospitals with over 15 years of experience. We provide integrated services including medical engineering consultations and building, equipping, furnishing, and rehabilitating hospitals.";
 
   return {
     title: metaTitle,

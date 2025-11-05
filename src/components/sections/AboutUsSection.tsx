@@ -130,7 +130,7 @@ const AboutUsSection = () => {
               {/* Profile Cover Image */}
               <div className="relative w-full md:w-48 lg:w-64 h-48 md:h-48 lg:h-64 rounded-lg overflow-hidden shadow-lg flex-shrink-0">
                 <Image
-                  src="/placeholder-profile-cover.jpg"
+                  src="/assets/images/placeholder-profile-cover.png"
                   alt={t('downloadProfile.title')}
                   fill
                   className="object-cover"

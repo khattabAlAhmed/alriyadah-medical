@@ -2,8 +2,10 @@
 
 import { useTranslations } from 'next-intl'
 import { motion } from 'framer-motion'
-import { Building2, Target, Award } from 'lucide-react'
+import Image from 'next/image'
+import { Building2, Target, Award, Download } from 'lucide-react'
 import { Card } from '@/components/ui/card'
+import { Button } from '@/components/ui/button'
 import { WavyBackground } from '@/components/ui/wavy-background'
 
 const AboutUsSection = () => {
@@ -113,6 +115,56 @@ const AboutUsSection = () => {
               </motion.article>
             )
           })}
+        </motion.div>
+
+        {/* Download Profile Section */}
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ delay: 0.6, duration: 0.6 }}
+          className="mt-12 md:mt-16 mb-12 md:mb-16"
+        >
+          <Card className="overflow-hidden border-2 border-primary/20 bg-card/50 backdrop-blur-sm hover:border-primary/40 transition-all duration-300">
+            <div className="flex flex-col md:flex-row items-center gap-6 md:gap-8 p-6 md:p-8">
+              {/* Profile Cover Image */}
+              <div className="relative w-full md:w-48 lg:w-64 h-48 md:h-48 lg:h-64 rounded-lg overflow-hidden shadow-lg flex-shrink-0">
+                <Image
+                  src="/placeholder-profile-cover.jpg"
+                  alt={t('downloadProfile.title')}
+                  fill
+                  className="object-cover"
+                  sizes="(max-width: 768px) 100vw, (max-width: 1024px) 192px, 256px"
+                />
+              </div>
+
+              {/* Download Info and Button */}
+              <div className="flex-1 text-center md:text-left">
+                <h3 className="text-xl md:text-2xl font-bold text-foreground mb-2">
+                  {t('downloadProfile.title')}
+                </h3>
+                {t('downloadProfile.description') && (
+                  <p className="text-sm md:text-base text-muted-foreground mb-4">
+                    {t('downloadProfile.description')}
+                  </p>
+                )}
+                <Button
+                  asChild
+                  size="lg"
+                  className="w-full md:w-auto"
+                >
+                  <a
+                    href="/profile.pdf"
+                    download
+                    className="inline-flex items-center gap-2"
+                  >
+                    <Download className="w-5 h-5" />
+                    {t('downloadProfile.buttonText')}
+                  </a>
+                </Button>
+              </div>
+            </div>
+          </Card>
         </motion.div>
 
         {/* Additional Visual Elements */}

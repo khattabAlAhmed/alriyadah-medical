@@ -65,7 +65,12 @@
         "approach": "We operate according to the highest accredited professional standards in medical engineering consultations and health facility construction. We seek to build strategic partnerships with health institutions, donor agencies, and both the public and private sectors, to provide integrated solutions in building, equipping, furnishing, and rehabilitating hospitals.",
         "yearsExperience": "Years of Experience",
         "internationalStandards": "International Standards",
-        "strategicPartnerships": "Strategic Partnerships"
+        "strategicPartnerships": "Strategic Partnerships",
+        "downloadProfile": {
+            "title": "Download Our Profile",
+            "buttonText": "Download PDF",
+            "description": "Get our comprehensive company profile"
+        }
     },
     "AboutUsPage": {
         "metaTitle": "About Us - Al-Riyadah Al-Wataniya Trading and Medical Services",

@@ -175,9 +175,9 @@ const Footer = () => {
                   <p className="text-sm text-muted-foreground">
                     {contactT("address.locations.0")}
                   </p>
-                  <p className="text-sm text-muted-foreground">
+                  {/* <p className="text-sm text-muted-foreground">
                     {contactT("address.locations.1")}
-                  </p>
+                  </p> */}
                 </div>
               </div>
 

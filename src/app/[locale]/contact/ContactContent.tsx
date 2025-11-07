@@ -107,11 +107,11 @@ const ContactContent = () => {
       icon: MapPin,
       title: t('contactInfo.locations.title'),
       items: [
-        {
-          label: t('contactInfo.locations.sanaa.city'),
-          value: t('contactInfo.locations.sanaa.address'),
-          detail: t('contactInfo.locations.sanaa.landmark')
-        },
+        // {
+        //   label: t('contactInfo.locations.sanaa.city'),
+        //   value: t('contactInfo.locations.sanaa.address'),
+        //   detail: t('contactInfo.locations.sanaa.landmark')
+        // },
         {
           label: t('contactInfo.locations.aden.city'),
           value: t('contactInfo.locations.aden.address'),
@@ -492,7 +492,7 @@ const ContactContent = () => {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8"
           >
-            <Card className="p-6 hover:shadow-lg transition-shadow duration-300">
+            {/* <Card className="p-6 hover:shadow-lg transition-shadow duration-300">
               <div className="flex items-start gap-4">
                 <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center shrink-0">
                   <MapPin className="w-6 h-6 text-primary" />
@@ -516,7 +516,7 @@ const ContactContent = () => {
                   </Button>
                 </div>
               </div>
-            </Card>
+            </Card> */}
 
             <Card className="p-6 hover:shadow-lg transition-shadow duration-300">
               <div className="flex items-start gap-4">

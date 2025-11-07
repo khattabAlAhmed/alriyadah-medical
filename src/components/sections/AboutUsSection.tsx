@@ -154,7 +154,7 @@ const AboutUsSection = () => {
                   className="w-full md:w-auto"
                 >
                   <a
-                    href="/profile.pdf"
+                    href="/assets/company_profile.pdf"
                     download
                     className="inline-flex items-center gap-2"
                   >

@@ -256,7 +256,6 @@
         "address": {
             "label": "Our Locations",
             "locations": [
-                "Sana'a - Al-Tahrir Street",
                 "Aden - Al-Mansoura - Al-Tas'een Street"
             ]
         },
@@ -286,11 +285,6 @@
             "subtitle": "Reach us through the following channels",
             "locations": {
                 "title": "Our Locations",
-                "sanaa": {
-                    "city": "Sana'a",
-                    "address": "Al-Tahrir Street",
-                    "landmark": "Near Al-Tahrir Square"
-                },
                 "aden": {
                     "city": "Aden",
                     "address": "Al-Mansoura - Al-Tas'een Street",
@@ -384,7 +378,7 @@
                 },
                 "q2": {
                     "question": "How can I get a consultation?",
-                    "answer": "You can contact us via phone, email, or visit one of our offices in Sana'a or Aden. Our team is ready to provide specialized consultations based on your needs."
+                    "answer": "You can contact us via phone, email, or visit one of our offices in Aden. Our team is ready to provide specialized consultations based on your needs."
                 },
                 "q3": {
                     "question": "Do you provide services outside Yemen?",

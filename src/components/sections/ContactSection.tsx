@@ -35,7 +35,7 @@ const ContactSection = () => {
     {
       icon: MapPin,
       label: t("address.label"),
-      items: [t("address.locations.0"), t("address.locations.1")],
+      items: [t("address.locations.0")],
       type: "address" as const,
     },
     {

@@ -1,19 +1,19 @@
 "use client";
 
-import { useTranslations } from "next-intl";
+import { useTranslations, useLocale } from "next-intl";
 import Image from "next/image";
 import Link from "next/link";
 import { Link as LinkNavigation } from "@/i18n/navigation";
 import { Separator } from "@/components/ui/separator";
-import { HoverCard } from "@/components/ui/hover-card";
-import DeveloperCard from "@/components/sections/DeveloperCard";
-import { 
-  Facebook, 
-  Twitter, 
-  Linkedin, 
-  Instagram, 
-  Mail, 
-  MapPin, 
+import { BuiltWithLove } from "@/components/BuiltWithLove";
+
+import {
+  Facebook,
+  Twitter,
+  Linkedin,
+  Instagram,
+  Mail,
+  MapPin,
   Phone,
   ChevronRight
 } from "lucide-react";
@@ -21,6 +21,7 @@ import {
 const Footer = () => {
   const t = useTranslations("Footer");
   const contactT = useTranslations("ContactSection");
+  const locale = useLocale();
   const currentYear = new Date().getFullYear();
 
   const quickLinks = [
@@ -89,7 +90,7 @@ const Footer = () => {
             <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
               {t("about.description")}
             </p>
-            
+
             {/* Social Links */}
             <div className="pt-4">
               <h4 className="text-sm font-semibold text-foreground mb-3">
@@ -193,7 +194,7 @@ const Footer = () => {
                   <a
                     href={`tel:${contactT("phone.numbers.0").replace(/\s+/g, "")}`}
                     className="block text-sm text-muted-foreground hover:text-primary transition-colors duration-200"
-                    // dir="ltr"
+                  // dir="ltr"
                   >
                     {contactT("phone.numbers.0")}
                   </a>
@@ -233,16 +234,7 @@ const Footer = () => {
             {/* <p className="text-xs sm:text-sm text-muted-foreground text-center sm:text-right">
               {t("poweredBy")}
             </p> */}
-            <HoverCard
-              content={<DeveloperCard />}
-              side="top"
-              align="center"
-              className="inline-block"
-            >
-              <span className="text-xs sm:text-sm text-muted-foreground hover:text-primary transition-colors cursor-pointer">
-                {t("builtWithLove")}
-              </span>
-            </HoverCard>
+            <BuiltWithLove lang={locale as "en" | "ar"} />
           </div>
         </div>
       </div>
